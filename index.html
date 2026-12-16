@@ -23,13 +23,14 @@
 </head>
 <body>
 <h1>Privacy Policy – Study Companion</h1>
-<p><strong>Last updated: 2026-12-11</strong></p>
+<p><strong>Last updated: 2026-12-16</strong></p>
 <p>Study Companion is a study app for competitive-exam preparation (NEET and JEE), published for Android, iOS and the web. It is <strong>local-first</strong>: your study data stays on your device and is not sent to us.</p>
 <h2>1. Summary</h2>
 <ul>
   <li>No account, sign-in, server or cloud sync.</li>
   <li>Your study data is stored only on your device.</li>
-  <li>Android and web builds are in scope for ads from Google AdMob, and Android offers an optional one-time purchase through Google Play Billing. Those Google services process limited data as described in sections 7 and 8.</li>
+  <li>Android builds show ads from Google AdMob and offer an optional one-time purchase through Google Play Billing. Those Google services process limited data as described in sections 7 and 8. The current web build has neither.</li>
+  <li>On iOS, no ads are shown and no purchases are offered.</li>
   <li>The app itself has no analytics or crash-reporting SDK; AdMob is the only third-party advertising SDK, and it runs only where ads are enabled.</li>
   <li>In phone and desktop builds you can export and import your own backup at any time (the web build has no backup yet), and uninstalling the app removes your data.</li>
 </ul>
@@ -41,9 +42,9 @@
   <li><strong>Syllabus progress</strong> – chapter/subject ids and the stage you reached.</li>
   <li><strong>Attempts</strong> – imported paper/CBT attempts, quick-log tallies, scores and per-question results.</li>
   <li><strong>Settings</strong> – preferences such as your desired retention target.</li>
-  <li><strong>Entitlement record</strong> – first install date, v1.0 cohort flag and whether the optional one-time unlock is owned. The unlock SKU exists in the build, but premium extras are not shipped in v1.0 (the purchase is a thank-you).</li>
+  <li><strong>Entitlement record</strong> – first install date, v1.0 cohort flag and whether the optional one-time unlock is owned. The unlock SKU exists in Android builds, but premium extras are not shipped in v1.0 (the purchase is a thank-you).</li>
 </ul>
-<p>This data is not transmitted to us. It is readable by you through the app and through the backups you export.</p>
+<p>This data is not transmitted to us. It is readable by you through the app and through the backups you export. On the web build the storage belongs to the browser: it can evict the database at any time, and the app shows a warning when the browser is not promising to keep it. Use a phone or desktop build for lasting data and backups.</p>
 <h2>3. What the app itself does not collect</h2>
 <p>The app does not collect or request your name, email address, phone number, contacts, precise location, health data, or your study content. It has no analytics or crash-reporting library, and it never uploads your cards, reviews, attempts or progress.</p>
 <p>Android builds include the Google AdMob SDK, which processes ad data as described in section 7. That data is handled by Google, is not stored by the app, and never includes your study content.</p>
@@ -51,7 +52,7 @@
 <p>The current build uses these features. Each permission is requested only when you use the feature that needs it:</p>
 <ul>
   <li><strong>Camera</strong> – when you photograph a mistake to add it to your vault, the app asks for camera access, and the image is stored on your device. It is never uploaded. The iOS app declares <code>NSCameraUsageDescription</code> for this.</li>
-  <li><strong>Photos</strong> – when you import a mistake image, the app uses the operating system's photo picker to let you choose one. It does not request broad access to your photo library, and the chosen image is copied into the app's own storage on your device. The iOS app declares <code>NSPhotoLibraryUsageDescription</code> for the picker.</li>
+  <li><strong>Photos</strong> – when you import a mistake image, the app uses the operating system's photo picker to let you choose one. It does not request broad access to your photo library, and the chosen image is copied into the app's own storage on your device. The picker needs no photo-library permission, so the iOS app declares no photo-library usage string.</li>
   <li><strong>Notifications</strong> – reminders are opt-in. If you enable them, the app asks for notification permission and schedules the reminders locally on your device. You can turn them off in the app or in system settings.</li>
 </ul>
 <h2>5. Permissions</h2>
@@ -89,7 +90,7 @@
 <ul>
   <li><strong>Export/backup</strong> – in the Android, iOS and desktop builds you can export your database and images as a zip file from within the app (Settings → Data). You choose where it goes; it is not sent to us. Backups are not encrypted, so store them somewhere safe. The web build currently has no backup export or import; use a phone or desktop build for that.</li>
   <li><strong>Import</strong> – you can restore a backup zip you picked. The app asks you to confirm first, because import replaces the study data currently on the device.</li>
-  <li><strong>Deletion</strong> – you can delete individual cards in the app. Settings → &quot;Delete all my data&quot; removes every mistake, review, attempt, syllabus tick, setting and saved photo from the device, and stops any focus block; your install record (used for the v1.0 cohort) is kept. Uninstalling the app or clearing its data deletes the rest. Because we hold no copy, we cannot recover your data for you after deletion.</li>
+  <li><strong>Deletion</strong> – you can delete individual cards in the app. Settings → "Delete all my data" removes every mistake, review, attempt, syllabus tick, setting and saved photo from the device, and stops any focus block; your install record (used for the v1.0 cohort) is kept. Uninstalling the app or clearing its data deletes the rest. Because we hold no copy, we cannot recover your data for you after deletion.</li>
 </ul>
 <h2>11. Retention</h2>
 <p>We retain no server-side copy of your study data, so there is nothing for us to retain or delete. Data on your device stays until you delete it or uninstall the app. Ad and purchase records held by Google are retained under Google's policies.</p>
@@ -98,7 +99,7 @@
 <h2>13. International users</h2>
 <p>Your study data is processed on your own device. Where Google handles ad or payment data, it does so under its own terms and policies, including cross-border transfers described there.</p>
 <h2>14. Google Play Data Safety</h2>
-<p>The Google Play Data Safety declaration for this app <strong>must mirror this policy</strong>. In particular it must declare the data the AdMob SDK processes (device or other IDs, approximate location, app interactions and diagnostics, for advertising), the purchase data handled by Google Play, and the fact that study content is not collected. If the SDK, its configuration or the billing surface changes, both this policy and the Data Safety form must be updated together.</p>
+<p>The Data Safety section of the Google Play listing describes the same data handling as this policy: the data the AdMob SDK processes (device or other IDs, approximate location, app interactions and diagnostics, for advertising), the purchase data handled by Google Play, and the fact that study content is not collected. If the SDK, its configuration or the billing surface changes, that section is updated together with this policy.</p>
 <h2>15. Changes to this policy</h2>
 <p>We may update this policy as features ship. The current version is always in this file in the app's source repository, with the "Last updated" date above. The same file is the canonical policy referenced from the in-app summary.</p>
 <h2>16. Contact</h2>
