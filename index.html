@@ -46,7 +46,7 @@
 <p>This data is not transmitted to us. It is readable by you through the app and through the backups you export.</p>
 <h2>3. What the app itself does not collect</h2>
 <p>The app does not collect or request your name, email address, phone number, contacts, precise location, health data, or your study content. It has no analytics or crash-reporting library, and it never uploads your cards, reviews, attempts or progress.</p>
-<p>Android and web builds include the Google AdMob SDK, which processes ad data as described in section 7. That data is handled by Google, is not stored by the app, and never includes your study content.</p>
+<p>Android builds include the Google AdMob SDK, which processes ad data as described in section 7. That data is handled by Google, is not stored by the app, and never includes your study content.</p>
 <h2>4. Camera, photos and notifications</h2>
 <p>The current build uses these features. Each permission is requested only when you use the feature that needs it:</p>
 <ul>
@@ -64,8 +64,8 @@
   <li>A <strong>foreground service</strong> while a block session runs, so the block keeps working when you switch apps or turn the screen off. Its notification carries the Stop action.</li>
 </ul>
 <p>The blocker only reads the foreground app's package name; it does not read what you type or the content of other apps. Foreground-app information is processed <strong>locally on your device only</strong>. It is never sent to us or to any third party, is not used for advertising or profiling, and is not stored on a server. The list of apps you choose to block and the last focus settings stay on your device until you change them, clear the app's data or uninstall the app; foreground-app information itself is never stored. An unlock you granted lasts until it expires, even if you stop the session.</p>
-<h2>7. Advertising (Android and web)</h2>
-<p>Android and web builds are in scope for ads served by <strong>Google AdMob</strong>. The current build loads the banner on Android only (the AdMob Flutter SDK has no web implementation yet), shows it on home surfaces only (Dashboard and Vault) and never during an attempt, review, capture or grading flow.</p>
+<h2>7. Advertising (Android)</h2>
+<p>Ads are served by <strong>Google AdMob</strong> on Android builds only. The current build loads the banner on Android only (the AdMob Flutter SDK has no web implementation yet), shows it on home surfaces only (Dashboard and Vault) and never during an attempt, review, capture or grading flow.</p>
 <p>What the AdMob SDK may collect or share (as described by Google for AdMob):</p>
 <ul>
   <li>your device or advertising identifier and similar device signals;</li>
