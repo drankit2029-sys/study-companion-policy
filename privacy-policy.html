@@ -44,7 +44,7 @@
   <li><strong>Settings</strong> – preferences such as your desired retention target.</li>
   <li><strong>Entitlement record</strong> – first install date, v1.0 cohort flag and whether the optional one-time unlock is owned. The unlock SKU exists in Android builds, but premium extras are not shipped in v1.0 (the purchase is a thank-you).</li>
 </ul>
-<p>This data is not transmitted to us. It is readable by you through the app and through the backups you export.</p>
+<p>This data is not transmitted to us. It is readable by you through the app and through the backups you export. On the web build the storage belongs to the browser: it can evict the database at any time, and the app shows a warning when the browser is not promising to keep it. Use a phone or desktop build for lasting data and backups.</p>
 <h2>3. What the app itself does not collect</h2>
 <p>The app does not collect or request your name, email address, phone number, contacts, precise location, health data, or your study content. It has no analytics or crash-reporting library, and it never uploads your cards, reviews, attempts or progress.</p>
 <p>Android and web builds include the Google AdMob SDK, which processes ad data as described in section 7. That data is handled by Google, is not stored by the app, and never includes your study content.</p>
@@ -52,7 +52,7 @@
 <p>The current build uses these features. Each permission is requested only when you use the feature that needs it:</p>
 <ul>
   <li><strong>Camera</strong> – when you photograph a mistake to add it to your vault, the app asks for camera access, and the image is stored on your device. It is never uploaded. The iOS app declares <code>NSCameraUsageDescription</code> for this.</li>
-  <li><strong>Photos</strong> – when you import a mistake image, the app uses the operating system's photo picker to let you choose one. It does not request broad access to your photo library, and the chosen image is copied into the app's own storage on your device. The iOS app declares <code>NSPhotoLibraryUsageDescription</code> for the picker.</li>
+  <li><strong>Photos</strong> – when you import a mistake image, the app uses the operating system's photo picker to let you choose one. It does not request broad access to your photo library, and the chosen image is copied into the app's own storage on your device. The picker needs no photo-library permission, so the iOS app declares no photo-library usage string.</li>
   <li><strong>Notifications</strong> – reminders are opt-in. If you enable them, the app asks for notification permission and schedules the reminders locally on your device. You can turn them off in the app or in system settings.</li>
 </ul>
 <h2>5. Permissions</h2>
@@ -64,7 +64,7 @@
   <li><strong>Display over other apps</strong> (overlay) to draw the block screen on top of an app you chose to block.</li>
   <li>A <strong>foreground service</strong> while a block session runs, so the block keeps working when you switch apps or turn the screen off. Its notification carries the Stop action.</li>
 </ul>
-<p>The blocker only reads the foreground app's package name; it does not read what you type or the content of other apps. Foreground-app information is processed <strong>locally on your device only</strong>. It is never sent to us or to any third party, is not used for advertising or profiling, and is not stored on a server. The list of apps you choose to block is stored on your device, and foreground-app/blocking data is kept only while the blocker is enabled or running; it is discarded when you stop the session, clear the app's data or uninstall the app.</p>
+<p>The blocker only reads the foreground app's package name; it does not read what you type or the content of other apps. Foreground-app information is processed <strong>locally on your device only</strong>. It is never sent to us or to any third party, is not used for advertising or profiling, and is not stored on a server. The list of apps you choose to block is stored on your device, and foreground-app/blocking data is kept only while the blocker is enabled or running; it is discarded when you stop the session, clear the app's data or uninstall the app. One exception: an unlock you granted lasts until it expires, even if you stop the session.</p>
 <h2>7. Advertising (Android and web)</h2>
 <p>Android and web builds are in scope for ads served by <strong>Google AdMob</strong>. The current build loads the banner on Android only (the AdMob Flutter SDK has no web implementation yet), shows it on home surfaces only (Dashboard and Vault) and never during an attempt, review, capture or grading flow.</p>
 <p>What the AdMob SDK may collect or share (as described by Google for AdMob):</p>
