@@ -28,7 +28,7 @@
 <h2>1. Summary</h2>
 <ul>
   <li>No account, sign-in, server or cloud sync.</li>
-  <li>Your study data is stored only on your device.</li>
+  <li>Your study data is stored on your device. Your phone's own backup (iCloud on iOS, Google on Android) may copy it - the app never uploads it.</li>
   <li>Android builds show ads from Google AdMob and offer an optional one-time purchase through Google Play Billing. Those Google services process limited data as described in sections 7 and 8. The current web build has neither.</li>
   <li>On iOS, no ads are shown and no purchases are offered.</li>
   <li>The app itself has no analytics or crash-reporting SDK; AdMob is the only third-party advertising SDK, and it runs only where ads are enabled.</li>
@@ -74,7 +74,7 @@
   <li>ad impressions, clicks and other ad interactions;</li>
   <li>diagnostic data about SDK performance and crashes.</li>
 </ul>
-<p>What the app stores: <strong>nothing from the ad SDK</strong>. No ad identifier, ad interaction or consent choice is written into the app's database, and your study content is never shared with the ad SDK.</p>
+<p>What the app stores: <strong>nothing from the ad SDK in its database</strong>. No ad identifier or ad interaction is written into the app's database, and your study content is never shared with the ad SDK. The Google consent SDK (UMP) does keep your consent choice in the app's on-device storage (outside the database) so it survives a restart; it is not sent to us, and "Delete all my data" resets it.</p>
 <p>Google and its ad partners use this data to serve, measure and limit ads under Google's own policies:</p>
 <ul>
   <li>Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
@@ -83,7 +83,7 @@
 <p>Where required by law (for example in the EEA or UK), a consent prompt is shown before ads are requested, and you can change your choice in the app or your device settings. The banner requests non-personalised ads. If the build you use shows no ads, this section does not apply. There is no ad monetization on iOS.</p>
 <h2>8. Purchases and billing (Google Play, Android)</h2>
 <p>On Android the app can offer an optional one-time unlock, handled by <strong>Google Play Billing</strong>. Google processes the payment; we never see or store your card or payment details, and no receipt is persisted in the app. We only learn whether the entitlement is owned, and the app stores that single yes/no flag locally so it works offline. Refunds and payment disputes are handled by Google Play.</p>
-<p>Web, desktop and iOS builds have no billing in v1.0, and iOS monetization is currently on standby.</p>
+<p>Web, desktop and iOS builds have no billing in this release: on iOS no ads are shown and no purchases are offered, so the AdMob and Play Billing sections above describe the Android build only.</p>
 <h2>9. Children and age</h2>
 <p>Study Companion is intended for an audience aged <strong>13 and over</strong> and is not directed at children under 13. We do not knowingly collect information from children under 13. If a parent or guardian believes a child has provided information, contact us and we will help you delete it (uninstalling the app removes the local data).</p>
 <h2>10. Backup, export and deletion</h2>
